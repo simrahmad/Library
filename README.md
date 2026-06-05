@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## 📚 README.md
 
 ### Project Name
@@ -60,3 +61,7 @@ The following API endpoints are available:
 * `POST /fines`: Create a new fine
 * `PUT /fines/:id`: Update a specific fine
 * `DELETE /fines/:id`: Delete a specific fine
+=======
+# Library
+Created with AI Engineering Workspace
+>>>>>>> ffc29bf1ecf9aa1b414b9307fe6d8ab830938a51
